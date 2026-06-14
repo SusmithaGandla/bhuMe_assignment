@@ -1,0 +1,6 @@
+geopandas
+shapely
+numpy
+rasterio
+scipy
+pillow
